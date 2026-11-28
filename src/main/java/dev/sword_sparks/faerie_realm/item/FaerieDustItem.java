@@ -1,4 +1,4 @@
-package com.sword_sparks.faerierealm.item;
+package dev.sword_sparks.faerierealm.item;
 
 import net.minecraft.world.item.Item;
 

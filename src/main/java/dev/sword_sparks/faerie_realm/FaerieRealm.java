@@ -1,4 +1,4 @@
-package com.sword_sparks.faerie_realm;
+package dev.sword_sparks.faerie_realm;
 
 import org.slf4j.Logger;
 

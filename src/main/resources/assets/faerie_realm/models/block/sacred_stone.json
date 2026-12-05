@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "faerie_realm:block/sacred_stone",
+    "up": "faerie_realm:block/sacred_stone",
+    "north": "faerie_realm:block/sacred_stone",
+    "east": "faerie_realm:block/sacred_stone",
+    "south": "faerie_realm:block/sacred_stone",
+    "west": "faerie_realm:block/sacred_stone",
+    "particle": "faerie_realm:block/sacred_stone"
+  },
+  "render_type": "solid"
+}

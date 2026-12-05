@@ -71,9 +71,9 @@ public class FaerieRealm {
             .title(Component.translatable("itemGroup.faerie_realm.faerie_realm_blocks"))
 		    .icon(() -> SACRED_STONE_ITEM.get().getDefaultInstance())
 		    .displayItems((parameters, output) -> {
-		    output.accept(SACRED_STONE_ITEM.get());
-                    output.accept(SACRED_COBBLESTONE_ITEM.get());
-		})
+		        output.accept(SACRED_STONE_ITEM.get());
+                output.accept(SACRED_COBBLESTONE_ITEM.get());
+		    })
            .build()); 
     public FaerieRealm(FMLJavaModLoadingContext context) {
         IEventBus modEventBus = context.getModEventBus();

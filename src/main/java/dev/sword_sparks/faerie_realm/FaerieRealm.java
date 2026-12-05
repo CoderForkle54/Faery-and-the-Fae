@@ -5,6 +5,7 @@ import org.slf4j.Logger;
 import com.mojang.logging.LogUtils;
 
 import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
@@ -61,13 +62,13 @@ public class FaerieRealm {
     // "faerie_realm:faerie_realm_blocks" - placed after the combat tab, icons and entries from our own content
     public static final RegistryObject<CreativeModeTab> FAERIE_REALM_ITEMS = CREATIVE_MODE_TABS.register("faerie_realm_items",
             () -> CreativeModeTab.builder()
+                    .title(Component.translatable("itemGroup.faerie_realm_items"))
                     .icon(() -> FAERY_DUST.get().getDefaultInstance())
-                    .displayItems((parameters, output) -> {
-                        output.accept(FAERY_DUST.get());
-                    })
+                    .displayItems((parameters, output) -> output.accept(FAERY_DUST.get()))
                     .build());
     public static final RegistryObject<CreativeModeTab> FAERIE_REALM_BLOCKS = CREATIVE_MODE_TABS.register("faerie_realm_blocks",
             () -> CreativeModeTab.builder()
+            .title(Component.translatable("itemGroup.faerie_realm_blocks"))
 		    .icon(() -> SACRED_STONE_ITEM.get().getDefaultInstance())
 		    .displayItems((parameters, output) -> {
 		    output.accept(SACRED_STONE_ITEM.get());
